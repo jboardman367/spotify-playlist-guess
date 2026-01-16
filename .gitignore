@@ -1,0 +1,5 @@
+__pycache__
+venv
+.env
+app_state.json
+cached_info.json
